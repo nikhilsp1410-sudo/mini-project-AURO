@@ -1,0 +1,13 @@
+export { default as LoginPage } from "@/pages/LoginPage";
+export { default as DashboardPage } from "@/pages/DashboardPage";
+export { default as ResourceManagementPage } from "@/pages/ResourceManagementPage";
+export { default as TimetableManagementPage } from "@/pages/TimetableManagementPage";
+export { default as ScheduleGenerationPage } from "@/pages/ScheduleGenerationPage";
+export { default as ConflictCenterPage } from "@/pages/ConflictCenterPage";
+export { default as SimulationCenterPage } from "@/pages/SimulationCenterPage";
+export { default as AlternativeComparisonPage } from "@/pages/AlternativeComparisonPage";
+export { default as ApprovalCenterPage } from "@/pages/ApprovalCenterPage";
+export { default as AuditLogsPage } from "@/pages/AuditLogsPage";
+export { default as FacultyDashboardPage } from "@/pages/FacultyDashboardPage";
+export { default as StudentDashboardPage } from "@/pages/StudentDashboardPage";
+export { default as NotFoundPage } from "@/pages/NotFoundPage";
